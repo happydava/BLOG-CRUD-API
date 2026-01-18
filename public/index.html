@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog CRUD API</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1> BLOG CRUD CREATOR</h1>
+
+    <div class="main-wrapper">
+      <!-- create or update form -->
+      <div class="form-section">
+        <h2> Create or update your post</h2>
+        <div id="alert" class="alert"></div>
+        
+        <form id="blogForm">
+          <div class="form-group">
+            <label for="title">Title</label>
+            <input type="text" id="title" placeholder="Enter title" required>
+          </div>
+
+          <div class="form-group">
+            <label for="body">Content *</label>
+            <textarea id="body" placeholder="Enter post content" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="author">Author</label>
+            <input type="text" id="author" placeholder="Enter author name">
+          </div>
+
+          <button type="submit" id="submitBtn"> Create </button>
+        </form>
+      </div>
+
+      <!-- Search by ID -->
+      <div class="form-section">
+        <h2> Search post by ID</h2>
+        <div id="searchAlert" class="alert"></div>
+        
+        <form id="searchForm">
+          <div class="form-group">
+            <label for="searchId">ID post</label>
+            <input type="text" id="searchId" placeholder="Enter post ID">
+          </div>
+
+          <button type="submit" id="searchBtn">Search</button>
+          <button type="button" id="clearSearchBtn" style="margin-top: 10px; background: #6c757d;">Clear</button>
+        </form>
+
+        <div id="searchResult" style="margin-top: 20px;"></div>
+      </div>
+    </div>
+
+    <!-- List of all posts -->
+    <div class="posts-section">
+      <h2> All posts</h2>
+      <div id="postsContainer" class="loading">Uploading. Wait pls</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
